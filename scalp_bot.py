@@ -624,4 +624,8 @@ def evaluate_pair(df, df15, min_strength=45, strict_htf=False, diag=None):
         tk = last_val(tenkan)
         kj = last_val(kijun)
         if tk is not None and kj is not None:
-            if tk > kj:
+            if tk > kj:active =
+    for s in st.session_state.signals:
+    end_ts = s.get("entry_ts", 0) + s.get("exp_sec", 0)
+    if now_ts <= end_ts + 2:
+        active.append(s)
