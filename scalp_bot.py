@@ -625,4 +625,3 @@ def evaluate_pair(df, df15, min_strength=45, strict_htf=False, diag=None):
         kj = last_val(kijun)
         if tk is not None and kj is not None:
             if tk > kj:
-        
